@@ -1,0 +1,7 @@
+# Local Sites registration is unrelated to GitHub Pages.
+.openai/
+
+# Keep the original full song in the local folder only. The page uses the short edit.
+dist/assets/lizzo-birthday-girl-official-audio-lizzo-music_rwvo68mv.mp3
+
+*.wav
